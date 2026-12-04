@@ -12,7 +12,7 @@ source:
     sha256: b87ed564d857a226a3135bd2c42eae7b40eb64031cb9cbce124722af92cc8b9d
 
 build:
-  number: 1
+  number: 2
 
 requirements:
   build:
@@ -36,7 +36,7 @@ requirements:
     - gst-plugins-base ==${{ version }}
     - glib
     - if: not linux
-      then: libintl-devel <1
+      then: libintl-devel
     - libiconv
     - zlib
   run:
