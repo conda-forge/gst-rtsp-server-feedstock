@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.28.9"
+  version: "1.28.10"
 
 package:
   name: gst-rtsp-server
@@ -9,10 +9,10 @@ package:
 
 source:
   - url: https://gstreamer.freedesktop.org/src/gst-rtsp-server/gst-rtsp-server-${{ version }}.tar.xz
-    sha256: b87ed564d857a226a3135bd2c42eae7b40eb64031cb9cbce124722af92cc8b9d
+    sha256: ca9704ab8a7806e30bb1d090855958f14a812e4f40af38327e7562940d9d0105
 
 build:
-  number: 2
+  number: 0
 
 requirements:
   build:
